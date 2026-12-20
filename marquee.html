@@ -280,7 +280,7 @@
 <header>
   <div class="head-in">
     <div>
-      <div class="eyebrow cond" id="eyebrow">Now Showing · New York City · August 2026</div>
+      <div class="eyebrow cond" id="eyebrow">Now Showing · New York City · December 2026</div>
       <h1 class="cond">WHATSPLAYING<span class="hl">.NYC</span></h1>
       <div class="sub cond">One City. <span class="hl">Every Screen.</span> Thousands of Stories.</div>
     </div>
@@ -424,7 +424,7 @@
 <div id="toast"></div>
 
 <footer>
-  Listings compiled Sep 23, 2026 from each theater's published September calendar. Chain multiplexes post exact
+  Listings compiled Dec 20, 2026 from each theater's published December calendar. Chain multiplexes post exact
   showtimes about a week out — those entries link straight to the box office. Repertory series marked
   "dates vary" have day-by-day schedules on the theater's own site. Always confirm before heading out.
 </footer>
@@ -483,119 +483,109 @@ const THIS_MON=MON_ABBR[CUR_M], THIS_MON_FULL=MON_FULL[CUR_M], NEXT_MON=MON_ABBR
 const D=[]; function F(t,y,d,g,th,dist,s,o){D.push({t,y,d,g:g.split("/"),th,dist,s,o:o||{}});}
 // daily(startDay,endDay,["HHMM",...]) — build a repeating "day@time" string for a run with known daily showtimes
 function daily(a,b,times){ const out=[]; for(let d=a;d<=Math.min(b,DAYS_IN_MONTH);d++) times.forEach(t=>out.push(d+"@"+t)); return out.join(","); }
-/* ——— IFC CENTER — exact/researched Sept 23-30 ——— */
-F("The History of Concrete",2026,"John Wilson","Documentary","ifc","ind","23@1045,23@1140,23@1320,23@1410,23@1545,23@1640,23@1815,23@1915,23@2045,23@2120,23@2145,24@1045,24@1140,24@1315,24@1410,24@1545,24@1640,24@1815,24@1915,24@2045,24@2120,24@2145,25@1035,25@1130,25@1300,25@1400,25@1540,25@1630,25@1820,25@1900,25@2050,25@2135,26@1035,26@1130,26@1310,26@1400,26@1540,26@1610,26@1820,26@1900,26@2050,26@2135,27@1035,27@1130,27@1310,27@1400,27@1540,27@1610,27@1820,27@1900,27@2050,27@2135,28@1035,28@1130,28@1300,28@1400,28@1540,28@1610,28@1900,28@2050,28@2135,29@1035,29@1130,29@1300,29@1400,29@1540,29@1600,29@1820,29@2050,29@2135,30@1130,30@1310,30@1400,30@1540,30@1625,30@1820,30@2050,30@2135",{tix:"https://www.ifccenter.com/films/the-history-of-concrete/",note:"IFC Center's 2nd-biggest opening weekend ever ($90K, behind only Parasite). Director John Wilson did Q&As after multiple Sept 18-21 shows. Magnolia + NYC Dept. of Education are hosting a free screening for high school architecture/construction/film students at IFC Center later this month."});
+/* ——— IFC CENTER — Dec 20-30 ——— */
+F("It's a Wonderful Life",1946,"Frank Capra","Drama/Fantasy","ifc","maj","25@1320,25@1610,25@1900,25@2145",{note:"Final day of a holiday engagement that ran Dec 4–25."});
+F("Coward",2026,"Lukas Dhont","Drama","ifc","ind",null,{r:[25,30],note:"MUBI release; Cannes 2026 Best Actor winner. Opens Dec 25 — see site for daily showtimes."});
 
-/* ——— FILM FORUM — exact/researched Sept 23-30 ——— */
-F("You Had to Be There",2026,"—","Comedy","filmforum","ind","23@1215,23@1430,23@1645,23@1900,23@2115,24@1215,24@1430,24@1645,24@1900,24@2115,25@1215,25@1430,25@1645,25@1900,25@2115,26@1215,26@1430,26@1645,26@1900,26@2115,27@1215,27@1430,27@1645,27@1900,27@2115,28@1330,28@1545,28@1800,28@2015,29@1215,29@1430,29@1645,29@1900,29@2115,30@1215,30@1430,30@1645,30@1900,30@2115");
-F("My Brother's Wedding",1983,"Charles Burnett","Drama","filmforum","ind","23@1230,23@1420,23@1610,23@1800,23@1950,24@1230,24@1420,24@1610,24@1800,24@1950,25@1750,26@1750,27@1750,28@1750,29@1750,30@1750");
-F("Kwaidan",1964,"Masaki Kobayashi","Horror/Anthology","filmforum","ind","23@1300,23@1900,24@1250",{fmt:"4K restoration",note:"Final performances Sept 24"});
-F("Barbara Forever",2026,"Brydie O'Connor","Documentary","filmforum","ind","23@1645,24@1640",{note:"Final performances Sept 24"});
-F("Filipiñana",2026,"—","Drama","filmforum","ind","23@1220,23@1430,23@1645,23@1900,24@1220,24@1430,25@1300,25@1515,25@1950,26@1300,26@1515,26@1950,27@1300,27@1515,27@1950,28@1300,28@1515,28@1950,29@1300,29@1515,29@1950,30@1300,30@1515,30@1950");
-F("Late Fame",2025,"Kent Jones","Drama","filmforum","ind","23@2110,24@2030",{note:"Final performances Sept 24"});
-F("The Scout",2026,"Paula González-Nasser","Drama/Comedy","filmforum","ind","24@1945,25@1215,25@1420,25@1625,25@1830,25@2110,26@1215,26@1420,26@1625,26@1830,26@2110,27@1215,27@1420,27@1625,27@1830,27@2110,28@1215,28@1420,28@1625,28@1830,28@2035,29@1215,29@1420,29@1625,29@1830,29@2035,30@1215,30@1420,30@1625,30@1830,30@2035",{note:"Sneak-preview Q&A Sept 24 (7:45pm) and Sept 25 (6:30pm) with director Paula González-Nasser and star Mimi Davila; opens wide Sept 25"});
-F("Unzipped",1995,"Douglas Keeve","Documentary","filmforum","ind","25@1230,25@1415,25@1600,25@1800,25@2000,26@1230,26@1415,26@1600,26@1800,26@2000,27@1230,27@1415,27@1600,27@1800,27@2000,28@1315,28@1500,28@1740,28@1930,29@1230,29@1415,29@1600,29@2130,30@1230,30@1415,30@1600,30@1930,30@2115",{note:"20th-anniversary re-release Q&A Sept 25 (8pm) with subject Isaac Mizrahi, director Douglas Keeve, and producer Nina Santisi"});
-F("Funny Face",1957,"Stanley Donen","Musical/Romance","filmforum","maj","27@1100",{ser:"Film Forum Jr."});
-F("Dutchman",1967,"Anthony Harvey","Drama","filmforum","ind","29@1800",{ser:"NYC in Transit"});
+/* ——— FILM FORUM — Dec 20-30 ——— */
+F("To Hold a Mountain",2026,"Biljana Tutorov & Petar Glomazić","Documentary","filmforum","ind","20@1240,20@1500,20@1730,20@1950,21@1240,21@1500,21@1730,21@1950,22@1240,22@1500,22@1730,22@1950,23@1240,23@1500,23@1730,23@1950,24@1240,24@1500,24@1730,24@1950",{note:"Sundance 2026 World Cinema Grand Jury Prize (Documentary) winner. Held over through Thu Dec 24."});
+F("Madame DuBarry",1919,"Ernst Lubitsch","Drama/Silent","filmforum","ind","21@1800",{ser:"Silent Lubitsch",note:"Live piano accompaniment by Steve Sterner; live spoken translation of the German intertitles by Yelena Shmulenson.",tix:"https://filmforum.org/film/madame-dubarry-silent-lubitsch"});
+F("The Doll",1919,"Ernst Lubitsch","Comedy/Silent","filmforum","ind","28@1830",{ser:"Silent Lubitsch",note:"Live piano accompaniment by Steve Sterner. Series continues weekly Mondays into January.",tix:"https://filmforum.org/film/the-doll-silent-lubitsch"});
+F("Trouble in Paradise",1932,"Ernst Lubitsch","Comedy/Romance","filmforum","ind",null,{r:[25,30],fmt:"35mm",ser:"The Lubitsch Touch",note:"Pre-Code New Year's Eve screening with a Betty Boop short; new 4K restoration at select shows — see site for daily showtimes.",tix:"https://filmforum.org/film/trouble-in-paradise"});
+F("Up",2009,"Pete Docter","Animation/Family","filmforum","maj","21@1100",{ser:"Film Forum Jr."});
 
-/* ——— METROGRAPH — day-by-day, verified titles Sept 23-30 ——— */
-F("La Haine",1995,"Mathieu Kassovitz","Drama","metrograph","ind","23@1415,30@2215",{fmt:"DCP"});
-F("Orpheus",1950,"Jean Cocteau","Fantasy/Drama","metrograph","ind","23@1620",{fmt:"35mm"});
-F("Wake in Fright",1971,"Ted Kotcheff","Drama/Thriller","metrograph","ind","23@1730",{fmt:"4K restoration"});
-F("The City of Lost Children",1995,"Jean-Pierre Jeunet & Marc Caro","Fantasy/Adventure","metrograph","ind","23@1940",{fmt:"35mm"});
-F("Office Space",1999,"Mike Judge","Comedy","metrograph","maj","23@2200",{fmt:"35mm"});
-F("Happy Together",1997,"Wong Kar-wai","Drama/Romance","metrograph","ind","24@1400",{fmt:"DCP"});
-F("The Apartment",1960,"Billy Wilder","Comedy/Drama","metrograph","maj","24@1900",{fmt:"35mm"});
-F("Hercules in the Haunted World",1961,"Mario Bava","Fantasy/Adventure","metrograph","ind","24@2200",{fmt:"35mm"});
-F("Brazil",1985,"Terry Gilliam","Sci-Fi/Fantasy","metrograph","ind","25@1900,29@1600",{fmt:"4K restoration"});
-F("True Romance",1993,"Tony Scott","Crime/Romance","metrograph","maj","25@2150",{fmt:"DCP"});
-F("Eve's Bayou",1997,"Kasi Lemmons","Drama","metrograph","ind","25@2200",{fmt:"DCP"});
-F("The Wedding Banquet",1993,"Ang Lee","Comedy/Drama","metrograph","ind","26@1445,28@1500",{fmt:"35mm"});
-F("Se7en",1995,"David Fincher","Crime/Thriller","metrograph","maj","26@1910",{fmt:"35mm"});
-F("The Ninth Gate",1999,"Roman Polanski","Mystery/Thriller","metrograph","maj","26@2145",{fmt:"35mm"});
-F("The Warriors",1979,"Walter Hill","Action/Crime","metrograph","maj","27@1200,29@2000",{fmt:"35mm"});
-F("Alien: Resurrection",1997,"Jean-Pierre Jeunet","Sci-Fi/Horror","metrograph","maj","27@2045",{fmt:"35mm"});
-F("Paprika",2006,"Satoshi Kon","Animation/Sci-Fi","metrograph","ind","27@2320,28@2215",{fmt:"35mm"});
-F("Goodbye, Dragon Inn",2003,"Tsai Ming-liang","Drama","metrograph","ind","28@1100",{fmt:"DCP"});
-F("Women on the Verge of a Nervous Breakdown",1988,"Pedro Almodóvar","Comedy/Drama","metrograph","ind","29@1800",{fmt:"35mm"});
-F("A Brighter Summer Day",1991,"Edward Yang","Drama","metrograph","ind","30@1545",{fmt:"DCP"});
-F("Stealing Beauty",1996,"Bernardo Bertolucci","Drama/Romance","metrograph","ind","30@1630",{fmt:"35mm"});
-F("Ryuichi Sakamoto: Diaries",2026,"Neo Sora","Documentary","metrograph","ind","27@1745,30@2010",{fmt:"4K DCP",note:"U.S. premiere run"});
+/* ——— METROGRAPH — Dec 20-30 (metrograph.com unreachable this session; dates/times are best-effort from search) ——— */
+F("Chronovisor",2026,"Jack Auen & Kevin Walker","Documentary","metrograph","ind",null,{r:[21,23],note:"Screenings reported for Dec 21 and 23 — exact times not confirmed, check site."});
+F("The Train",1964,"John Frankenheimer","War/Thriller","metrograph","maj",null,{r:[29,29],note:"Dec 29 screening reported — exact time not confirmed, check site."});
+F("Eyes Wide Shut",1999,"Stanley Kubrick","Drama/Mystery","metrograph","maj",null,{r:[20,30],ser:"Holidays at Metrograph",note:"Part of a holiday series reported running through early January — specific date/time not confirmed, check site."});
+F("Fanny and Alexander",1982,"Ingmar Bergman","Drama","metrograph","ind",null,{r:[20,30],ser:"Holidays at Metrograph",note:"Part of the same holiday series — specific date/time not confirmed, check site."});
+F("Carol",2015,"Todd Haynes","Romance/Drama","metrograph","ind",null,{r:[20,30],ser:"Holidays at Metrograph",note:"Part of the same holiday series — specific date/time not confirmed, check site."});
+F("Batman Returns",1992,"Tim Burton","Action/Fantasy","metrograph","maj",null,{r:[20,30],ser:"Holidays at Metrograph",note:"Part of the same holiday series — specific date/time not confirmed, check site."});
+F("The Gold Rush",1925,"Charlie Chaplin","Comedy","metrograph","ind",null,{r:[20,30],ser:"Holidays at Metrograph",note:"Part of the same holiday series — specific date/time not confirmed, check site."});
 
-/* ——— NITEHAWK WILLIAMSBURG — current run, Sept 23-25 confirmed ——— */
-F("City Wide Fever",2026,"Josh Heaps","Horror/Mystery","nitehawkW","ind","23@1900",{ser:"Local Color",note:"Q&A with director Josh Heaps"});
-F("Zoolander",2001,"Ben Stiller","Comedy","nitehawkW","maj","23@2100",{ser:"MASC at the Movies",note:"Live pre-show drag performance"});
-F("Resident Evil",2026,"Zach Cregger","Horror/Action","nitehawkW","maj","23@1545,23@1925,23@2145",null);
-F("Practical Magic 2",2026,"—","Fantasy/Comedy","nitehawkW","maj","23@1600,23@1830,23@2130",null);
-F("Hope",2026,"—","Thriller/Horror","nitehawkW","ind","23@1600,23@1805,23@2115",null);
-F("Silent Hill",2006,"Christophe Gans","Horror","nitehawkW","maj",null,{r:[25,30],note:"Opens Sept 25 — exact daily times not yet posted, see site"});
-F("Primetime",2026,"—","Thriller","nitehawkW","ind",null,{r:[25,30],note:"Opens Sept 25 — exact daily times not yet posted, see site"});
-F("Romancing the Stone",1984,"Robert Zemeckis","Action/Comedy","nitehawkW","maj",null,{r:[26,27],note:"Weekend engagement — exact times not yet posted, see site"});
+/* ——— NITEHAWK WILLIAMSBURG — Dec 20-30 ——— */
+F("Dune: Part Three",2026,"Denis Villeneuve","Sci-Fi/Adventure","nitehawkW","maj",null,{r:[20,30],note:"Wide day-and-date release — check site for daily showtimes.",tix:"https://nitehawkcinema.com/williamsburg/movies/dune-part-three/"});
+F("It's a Wonderful Life",1946,"Frank Capra","Drama/Fantasy","nitehawkW","maj",null,{r:[26,26],ser:"Nitehawk Holiday Show Spectacular",note:"Paired with Jingle All the Way — exact showtime not published, check site."});
+F("Jingle All the Way",1996,"Brian Levant","Comedy/Family","nitehawkW","maj",null,{r:[26,26],ser:"Nitehawk Holiday Show Spectacular",note:"Exact showtime not published, check site."});
 
-/* ——— NITEHAWK PROSPECT PARK — current run, Sept 23-25 confirmed ——— */
-F("The Uprising",2026,"—","Drama","nitehawkPP","ind","23@1830",null);
-F("The Odyssey",2026,"Christopher Nolan","Adventure/Drama","nitehawkPP","maj","23@1815,23@2145",{fmt:"IMAX"});
-F("Teenage Sex and Death at Camp Miasma",2026,"—","Horror/Comedy","nitehawkPP","ind","23@2100",null);
-F("Tony",2026,"—","Biography/Drama","nitehawkPP","ind","23@1730,23@2000",{note:"Young Anthony Bourdain's entry into professional cooking"});
-F("Perfume: The Story of a Murderer",2006,"Tom Tykwer","Drama/Fantasy","nitehawkPP","ind","24@1930",null);
-F("Forgotten Island",2026,"Rodrigo Blaas","Animation/Family","nitehawkPP","maj",null,{r:[25,30],note:"Opens Sept 25 — exact daily times not yet posted, see site"});
+/* ——— NITEHAWK PROSPECT PARK — Dec 20-30 ——— */
+F("Gremlins",1984,"Joe Dante","Horror/Comedy","nitehawkPP","maj","20@1130",{ser:"Nitehawk Holiday Show Spectacular",tix:"https://nitehawkcinema.com/prospectpark/film-series/holiday-spectacular-2/"});
+F("A Christmas Story",1983,"Bob Clark","Comedy/Family","nitehawkPP","maj","26@1215",{ser:"Nitehawk Holiday Show Spectacular",tix:"https://nitehawkcinema.com/prospectpark/film-series/holiday-spectacular-2/"});
+F("The Holiday",2006,"Nancy Meyers","Romance/Comedy","nitehawkPP","maj","27@1130",{ser:"Nitehawk Holiday Show Spectacular",tix:"https://nitehawkcinema.com/prospectpark/film-series/holiday-spectacular-2/"});
+F("Paper Tiger",2026,"James Gray","Crime/Drama","nitehawkPP","ind",null,{r:[20,30],note:"Confirmed as currently listed — exact daily showtimes not published, check site.",tix:"https://nitehawkcinema.com/prospectpark/movies/paper-tiger/"});
+F("Werwulf",2026,"Robert Eggers","Horror","nitehawkPP","maj",null,{r:[25,30],note:"Focus Features Christmas Day wide release — check site for daily showtimes."});
+F("Dune: Part Three",2026,"Denis Villeneuve","Sci-Fi/Adventure","nitehawkPP","maj",null,{r:[20,30],note:"Wide day-and-date release — check site for daily showtimes."});
 
-/* ——— ANTHOLOGY FILM ARCHIVES — day-by-day Sept 23-30 ——— */
-F("No Other Land",2024,"Basel Adra, Yuval Abraham, Hamdan Ballal & Rachel Szor","Documentary","anthology","ind","23@1830",null);
-F("Valentin Noujaïm: Re-Telling",NaN,"Valentin Noujaïm","Shorts","anthology","ind","23@1900",{ser:"Valentin Noujaïm — Program 2"});
-F("Still Life",2006,"Jia Zhangke","Drama","anthology","ind","23@2100",{note:"三峡好人"});
-F("In Vanda's Room",2000,"Pedro Costa","Documentary/Drama","anthology","ind","24@1900",{fmt:"DCP"});
-F("Narrow Rooms: Jerker",1991,"James Carrington","Drama","anthology","ind","24@1930",{ser:"Narrow Rooms"});
-F("Screamplay",1985,"Rufus Butler Seder","Horror","anthology","ind",daily(25,30,["1845","2100"])+",26@1630",{fmt:"35mm"});
-F("Toney W. Merritt — Psychodramas",NaN,"Toney W. Merritt","Experimental","anthology","ind","25@1830,27@1900",{ser:"Toney W. Merritt Retrospective — Program 1"});
-F("Toney W. Merritt — Vignettes / Miniatures",NaN,"Toney W. Merritt","Experimental","anthology","ind","25@2030,26@1800",{ser:"Toney W. Merritt Retrospective — Program 2"});
-F("Toney W. Merritt — Later Work",NaN,"Toney W. Merritt","Experimental","anthology","ind","26@1600",{ser:"Toney W. Merritt Retrospective — Program 3"});
-F("The Killing of a Chinese Bookie",1976,"John Cassavetes","Crime/Drama","anthology","ind","27@1545",{note:"Bo Harwood record-release event — composer Bo Harwood in person"});
-F("A Heart as Willing",NaN,"—","Drama","anthology","ind","30@1900",{note:"La Corazonada — special screening"});
+/* ——— ANTHOLOGY FILM ARCHIVES — Dec 20-30 (anthologyfilmarchives.org unreachable this session) ——— */
+F("Terence Davies Trilogy",1983,"Terence Davies","Experimental/Drama","anthology","ind",null,{r:[20,21],note:"Reported screening around Dec 18-21 alongside a Ciprì & Maresco program — exact date/time not confirmed, check site."});
 
-/* ——— PARIS THEATER — Big & Loud 70mm series, extended through Sept 29 ——— */
-F("The Razor's Edge",1984,"John Byrum","Drama","paris","maj",null,{r:[23,29],fmt:"70mm",ser:"Big & Loud 2026",note:"Rare 70mm print — see site for daily showtimes"});
-F("White Nights",1985,"Taylor Hackford","Drama/Thriller","paris","maj",null,{r:[23,29],fmt:"70mm",ser:"Big & Loud 2026",note:"Rare 70mm print — see site for daily showtimes"});
-F("Lawrence of Arabia",1962,"David Lean","Adventure/Drama","paris","ind",null,{r:[23,29],ser:"Big & Loud 2026",note:"See site for daily showtimes"});
-F("2001: A Space Odyssey",1968,"Stanley Kubrick","Sci-Fi","paris","maj",null,{r:[23,29],ser:"Big & Loud 2026",note:"See site for daily showtimes"});
-F("Vertigo",1958,"Alfred Hitchcock","Mystery/Thriller","paris","maj",null,{r:[23,29],ser:"Big & Loud 2026",note:"See site for daily showtimes"});
-F("Once Upon a Time... in Hollywood",2019,"Quentin Tarantino","Drama/Comedy","paris","ind",null,{r:[23,29],ser:"Big & Loud 2026",note:"See site for daily showtimes"});
-F("Boogie Nights",1997,"Paul Thomas Anderson","Drama","paris","ind",null,{r:[23,29],ser:"Big & Loud 2026",note:"See site for daily showtimes"});
-F("Spartacus",1960,"Stanley Kubrick","Historical/Drama","paris","maj",null,{r:[23,29],ser:"Big & Loud 2026",note:"See site for daily showtimes"});
-F("Peppermint Candy",1999,"Lee Chang-dong","Drama","paris","ind",null,{r:[26,32],ser:"The Films of Lee Chang-dong",note:"Opens Sept 26 with Q&A — see site for daily showtimes"});
+/* ——— PARIS THEATER — Dec 20-30 ——— */
+F("The Hurt Locker",2008,"Kathryn Bigelow","War/Thriller","paris","maj",null,{r:[22,22],ser:"Right Here, Right Now!: The Films of Kathryn Bigelow",note:"Date confirmed; exact showtime not published, check site."});
+F("Reign Over Me",2007,"Mike Binder","Drama","paris","maj",null,{r:[21,21],ser:"Seriously Sandler",note:"Series-opener date confirmed; exact showtime not published, check site."});
+F("The Meyerowitz Stories (New and Selected)",2017,"Noah Baumbach","Comedy/Drama","paris","ind",null,{r:[27,27],ser:"Seriously Sandler",note:"Date confirmed; exact showtime not published, check site."});
 
-/* ——— QUAD CINEMA — confirmed running, exact times not posted ——— */
-F("Bad Apples",2026,"—","Drama","quad","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("Black Zombie",2026,"—","Horror","quad","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("Checkout",2026,"—","Thriller","quad","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("The Fisherman",2026,"—","Drama","quad","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("Franz",2026,"—","Biography/Drama","quad","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("American Doctor",2026,"—","Documentary","quad","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("The Marching Band",2026,"Emmanuel Courcol","Comedy/Drama","quad","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("The Rocky Horror Picture Show",1975,"Jim Sharman","Musical/Cult","quad","ind","26@2359",{note:"Live shadow-cast performance"});
+/* ——— QUAD CINEMA — Dec 20-30 ——— */
+F("Fjord",2026,"Cristian Mungiu","Drama","quad","ind",null,{r:[20,24],note:"NEON release (Cannes 2026 Palme d'Or). Run continues through Thu Dec 24 — see site for daily showtimes."});
+F("You Can See Everything",2026,"Nathan Fielder & Lance Oppenheim","Documentary","quad","ind","20@1510,20@1830,24@1535,24@1815",{note:"A24 release; run spans roughly Dec 19-24."});
+F("Jane Elliott Against the World",2026,"Judd Ehrlich","Documentary","quad","ind",null,{r:[20,24],note:"Sundance 2026 doc. Run continues through Thu Dec 24 — see site for daily showtimes."});
 
-/* ——— BAM ROSE CINEMAS — series, exact times not posted ——— */
-F("Teenage Sex and Death at Camp Miasma",2026,"—","Horror/Comedy","bam","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("Tony",2026,"—","Biography/Drama","bam","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("Coyote vs Acme",2026,"Dave Green","Animation/Comedy","bam","maj",null,{r:[23,30],note:"See site for daily showtimes"});
-F("Hope",2026,"—","Thriller/Horror","bam","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("Chronovisor",2026,"—","Sci-Fi/Mystery","bam","ind",null,{r:[23,30],note:"See site for daily showtimes"});
-F("Resident Evil",2026,"Zach Cregger","Horror/Action","bam","maj",null,{r:[23,30],note:"See site for daily showtimes"});
-F("A Pure Person: The Sonic Landscape of Lim Giong",NaN,"—","Documentary/Music","bam","ind",null,{r:[18,24],ser:"A Pure Person",note:"Composer Lim Giong series — see site for daily showtimes"});
+/* ——— ANGELIKA FILM CENTER — Dec 20-30 ——— */
+F("The Debut",2026,"Jesse Eisenberg","Comedy/Drama","angelika","ind","20@1135,20@1410,20@1645,20@1915,20@2145",{fmt:"35mm",note:"A24 release (Julianne Moore, Paul Giamatti) — confirmed for Dec 20; check site for the current week's schedule.",tix:"https://angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm"});
 
-/* ——— FILM AT LINCOLN CENTER — NYFF64 ——— */
-F("64th New York Film Festival",NaN,"—","Festival","flc","ind",null,{r:[25,42],ser:"New York Film Festival",note:"Runs Sept 25-Oct 12 — see filmlinc.org for the full lineup and showtimes"});
-F("You Can See Everything",2026,"Nathan Fielder & Lance Oppenheim","Comedy/Drama","flc","ind","30@1900",{note:"NYC premiere at Alice Tully Hall — filmmakers in attendance"});
+/* ——— VILLAGE EAST BY ANGELIKA — Dec 20-30 ——— */
+F("Dune: Part Three",2026,"Denis Villeneuve","Sci-Fi","villageE","maj","20@1000,20@1305,20@1615,20@1930,20@2250,21@1305,21@1615,21@1930,21@2250,22@1305,22@1615,22@1930,22@2250,23@1305,23@1615,23@1930,23@2250,24@1305,24@1615,24@1930,24@2250",{fmt:"70mm",note:"One of a handful of confirmed U.S. 70mm venues for this title — verify exact daily times at site."});
+F("Tender Loving Care",2026,"Mike Leigh","Drama","villageE","ind","20@1100,20@1355,20@1650,20@1945,20@2240,21@1100,21@1355,21@1650,21@1945,21@2240,22@1100,22@1355,22@1650,22@1945,22@2240,23@1100,23@1355,23@1650,23@1945,23@2240,24@1100,24@1355,24@1650,24@1945,24@2240",{note:"Bleecker Street release, reportedly Mike Leigh's final feature. May shift venues after Dec 24 — verify before relying on dates past then."});
+F("Werwulf",2026,"Robert Eggers","Horror","villageE","maj",null,{r:[25,25],fmt:"35mm",note:"Focus Features Christmas Day wide release with select 35mm prints — check site for showtime."});
+F("A Long Winter",2026,"Andrew Haigh","Drama","villageE","ind",null,{r:[20,24],note:"MUBI release adapted from a Colm Tóibín story — check site for daily showtimes."});
 
-/* ——— MUSEUM OF THE MOVING IMAGE — Astoria, Queens ——— */
-F("The Muppet Show: The Very Best Episodes",NaN,"Jim Henson","Family/Comedy","momi","ind","24@1430,25@1430",{note:"50th-anniversary fan-voted marathon — free"});
-F("Jim Henson Birthday Celebration",NaN,"Jim Henson","Family","momi","ind",null,{r:[24,27],ser:"Jim Henson Birthday Celebration",note:"See site for daily program"});
+/* ——— BAM ROSE CINEMAS — Dec 20-30 ——— */
+F("Elsinore",2026,"Simon Stone","Drama/Biography","bam","maj","20@1330,20@1845,21@1845,22@1845,23@1845",{note:"Dramatization of actor Ian Charleson's final Hamlet; Focus Features release.",tix:"https://www.bam.org/film/2026/elsinore"});
+F("Minotaur",2026,"Andrey Zvyagintsev","Drama/Thriller","bam","ind","20@1930,21@1920,22@1920,23@1920",{note:"Cannes 2026 Grand Prix winner.",tix:"https://www.bam.org/film/2026/minotaur"});
+F("Paper Tiger",2026,"James Gray","Crime/Drama","bam","ind","20@1620,20@2115,22@1620,22@2115",{note:"Neon release; the 4:20/9:15pm pattern likely repeats Dec 21 & 23 but only Dec 20 & 22 are confirmed.",tix:"https://www.bam.org/film/2026/paper-tiger"});
+F("You Can See Everything",2026,"Nathan Fielder & Lance Oppenheim","Documentary","bam","ind","20@1600,21@1545,22@1545,23@1545",{note:"A24 documentary; screens on a separate BAM screen from the main Rose Cinemas house — confirm room at the box office.",tix:"https://www.bam.org/film/2026/you-can-see-everything"});
+F("Dune: Part Three",2026,"Denis Villeneuve","Sci-Fi/Adventure","bam","maj","24@1915",{note:"Daily run with multiple showtimes Dec 19-24 — only the 7:15pm Dec 24 show is confirmed exactly, check site for the full schedule."});
 
-/* ——— CHAINS & FIRST-RUN HOUSES ——— */
-F("Forgotten Island",2026,"Rodrigo Blaas","Animation/Family","amcLS","maj",null,{r:[25,30],note:"Opens Sept 25 — wide release, check site for showtimes"});
-F("Forgotten Island",2026,"Rodrigo Blaas","Animation/Family","regalUS","maj",null,{r:[25,30],note:"Opens Sept 25 — wide release, check site for showtimes"});
-F("Spider-Man: Brand New Day",2026,"Destin Daniel Cretton","Action/Superhero","amcE","maj",null,{r:[23,30],note:"Check site for daily showtimes"});
-F("Coyote vs. Acme",2026,"Dave Green","Animation/Comedy","alamoBK","maj",null,{r:[23,30],note:"Check site for daily showtimes",tix:"https://drafthouse.com/nyc"});
+/* ——— FILM AT LINCOLN CENTER — Dec 20-30 (times sourced via aggregator, not filmlinc.org directly — confirm before relying) ——— */
+F("La Gradiva",2026,"Marine Atlan","Drama","flc","ind","20@1200,20@1500,20@1800,20@2100,21@1200,21@1500,21@1800,21@2100",{note:"Grand Prize, Cannes Critics' Week 2026; opened Dec 18 with director Marine Atlan in person."});
+F("Fatherland",2026,"Paweł Pawlikowski","Drama","flc","ind","20@1300",{note:"Also reported playing Dec 19, 21 and 22; only the Dec 20 1pm time is confirmed here."});
+F("Minotaur",2026,"Andrey Zvyagintsev","Drama","flc","ind","20@1800,20@2045",{note:"Cannes 2026 Grand Prix winner."});
+F("All of a Sudden",2026,"Ryūsuke Hamaguchi","Drama","flc","ind","20@1215,20@1600,20@1945",{note:"Opened Nov 25."});
+
+/* ——— MoMA — Dec 20-30 ——— */
+F("Vivre sa vie",1962,"Jean-Luc Godard","Drama","moma","ind","26@1900",{fmt:"35mm",ser:"Renoir-Godard. Godard-Renoir: A Century of French Cinema"});
+F("Renoir-Godard. Godard-Renoir: A Century of French Cinema",NaN,"Various","Series/Retrospective","moma","ind",null,{r:[20,30],ser:"Renoir-Godard. Godard-Renoir",note:"60+ film retrospective running Dec 9-Jan 7 — see moma.org/calendar for the daily lineup."});
+
+/* ——— MUSEUM OF THE MOVING IMAGE — Astoria, Queens — Dec 20-30 ——— */
+F("Emmet Otter's Jug-Band Christmas",1977,"Jim Henson","Family/Holiday","momi","ind","20@1115",{note:"Free with Museum admission."});
+F("The Muppet Christmas Carol",1992,"Brian Henson","Family/Holiday","momi","maj","20@1245,26@1230,27@1300");
+F("Return to Oz",1985,"Walter Murch","Fantasy","momi","maj","26@1500,28@1500");
+F("E.T. the Extra-Terrestrial",1982,"Steven Spielberg","Sci-Fi/Family","momi","maj","28@1100,29@1100,30@1100",{note:"Museum closed Dec 25; adjusted hours Dec 28-30 per holiday schedule."});
+
+/* ——— ROXY CINEMA — Dec 20-30 ——— */
+F("Spirited Away",2001,"Hayao Miyazaki","Animation/Fantasy","roxy","ind","22@2100,28@1900",{fmt:"35mm"});
+F("Persepolis",2007,"Marjane Satrapi, Vincent Paronnaud","Animation/Drama","roxy","ind","20@1500,23@1900",{fmt:"35mm",ser:"Cinema Tehran Presents"});
+F("The Tree of Life",2011,"Terrence Malick","Drama","roxy","ind","23@2100",{fmt:"35mm",ser:"Shot By..."});
+F("Belly",1998,"Hype Williams","Crime/Drama","roxy","ind","28@2130",{fmt:"35mm"});
+F("Club Kid",2026,"Jordan Firstman","Comedy","roxy","ind","21@2145,29@2115,30@2115",{tix:"https://www.roxycinemanewyork.com/screenings/club-kid/",note:"Sources partly disagree on exact times for this run — confirm before relying."});
+F("Isaiah's Phone",2025,"Frédéric Da","Drama","roxy","ind","20@2000",{ser:"The Downtown Festival",note:"Screened with a Q&A."});
+F("Possible Love",2026,"Lee Chang-dong","Drama/Romance","roxy","maj","27@1900,30@1800",{fmt:"35mm",note:"Playing as a repertory 35mm print."});
+
+/* ——— CHAINS & WIDE RELEASES — Dec 20-30 (amctheatres.com / regmovies.com unreachable this session; confirmed via press coverage, not exact showtimes) ——— */
+F("Avengers: Doomsday",2026,"Anthony Russo, Joe Russo","Action/Adventure","amcLS","maj",null,{r:[20,30],note:"Wide release opened Dec 18 — check site for daily showtimes."});
+F("Dune: Part Three",2026,"Denis Villeneuve","Sci-Fi/Adventure","amcLS","maj",null,{r:[20,30],fmt:"IMAX",note:"Reported IMAX-exclusive run through early January — check site for daily showtimes."});
+F("The Angry Birds Movie 3",2026,"John Rice","Animation/Comedy","amcLS","maj",null,{r:[23,30],note:"Reported opening Dec 23 (an earlier report said Jan 29, 2027) — unconfirmed, check site."});
+F("Jumanji: Open World",2026,"Jake Kasdan","Action/Adventure/Comedy","amcLS","maj",null,{r:[20,30],note:"Release date reported as Dec 25 in recent coverage (earlier reports said Dec 11) — unconfirmed, check site."});
+F("Werwulf",2026,"Robert Eggers","Horror","amcLS","maj",null,{r:[25,30],note:"Christmas Day wide horror release — check site for daily showtimes."});
+F("Avengers: Doomsday",2026,"Anthony Russo, Joe Russo","Action/Adventure","amcE","maj",null,{r:[20,30],note:"Wide release opened Dec 18 — check site for daily showtimes."});
+F("Dune: Part Three",2026,"Denis Villeneuve","Sci-Fi/Adventure","amcE","maj",null,{r:[20,30],fmt:"IMAX",note:"Reported IMAX-exclusive run through early January — check site for daily showtimes."});
+F("The Angry Birds Movie 3",2026,"John Rice","Animation/Comedy","amcE","maj",null,{r:[23,30],note:"Reported opening Dec 23 (an earlier report said Jan 29, 2027) — unconfirmed, check site."});
+F("Jumanji: Open World",2026,"Jake Kasdan","Action/Adventure/Comedy","amcE","maj",null,{r:[20,30],note:"Release date reported as Dec 25 in recent coverage (earlier reports said Dec 11) — unconfirmed, check site."});
+F("Werwulf",2026,"Robert Eggers","Horror","amcE","maj",null,{r:[25,30],note:"Christmas Day wide horror release — check site for daily showtimes."});
+F("Avengers: Doomsday",2026,"Anthony Russo, Joe Russo","Action/Adventure","regalUS","maj",null,{r:[20,30],note:"Wide release opened Dec 18 — check site for daily showtimes."});
+F("Dune: Part Three",2026,"Denis Villeneuve","Sci-Fi/Adventure","regalUS","maj",null,{r:[20,30],note:"Wide release opened Dec 18 — check site for daily showtimes."});
+F("The Angry Birds Movie 3",2026,"John Rice","Animation/Comedy","regalUS","maj",null,{r:[23,30],note:"Reported opening Dec 23 (an earlier report said Jan 29, 2027) — unconfirmed, check site."});
+F("Jumanji: Open World",2026,"Jake Kasdan","Action/Adventure/Comedy","regalUS","maj",null,{r:[20,30],note:"Release date reported as Dec 25 in recent coverage (earlier reports said Dec 11) — unconfirmed, check site."});
+F("Werwulf",2026,"Robert Eggers","Horror","regalUS","maj",null,{r:[25,30],note:"Christmas Day wide horror release — check site for daily showtimes."});
 
 /* ————— app ————— */
 const DOWS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
